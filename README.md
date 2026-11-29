@@ -316,6 +316,72 @@ Before learning from, installing, or recommending anything external:
 
 ---
 
+## Part 9 — Creative entries for make.fun: writing & video
+
+The pipeline in Part 1 gets an entry *submitted*; this part is about making it
+*place*. Two families behave very differently.
+
+### 9.1 Writing entries (judged text comps)
+
+- **Research the judge first** (same rule as 1.1): read the top entries' public
+  judge artifacts and note what earns points *in this genre* before writing a
+  word. Judges differ per competition; last comp's winning formula is a
+  hypothesis, not a rule.
+- **Concrete beats abstract — the most expensive lesson so far.** In an
+  AI-judged "make the judge feel thankful" comp ($250, 9,134 entries), an
+  elegant entry built on a single abstract gesture (a chair pulled out, warm
+  tea, no characters, no story) placed ~4,253rd. Every top-10 entry was **one
+  concrete scene with named people and a clear moment, ~100–160 words —
+  1.5–2.6× longer** — scoring ~45% higher. Rule: give the judge a scene it can
+  see, with people in it; length in service of the scene, not padding.
+- **Titles are scene fragments, not labels.** Top entries titled themselves
+  with a shard of the scene itself. A descriptive label ("A Chair, Pulled
+  Out") reads like a catalogue entry and scores like one.
+- **Author it in-session.** Judged entries track how much of the text was
+  self-authored in the recorded session (our text entries scored 93.9–100%).
+  Write and revise the piece yourself inside the session; never paste in a
+  blob produced elsewhere (this is the same provenance gate as 1.3).
+- **News-image comps** (a daily newspaper front page, drawn by a program):
+  the entry is code that *draws* a believable front page — masthead, headline
+  from the day's real news, columns, weather, prices — deterministically.
+  All of Part 1's Python gates apply (single file or the `sys.path` fix,
+  `$MAKEFUN_OUTPUT_DIR` only, reproduce the grader run with
+  `python3 -P -s`). Rhythm: the edition for day N is built the next morning
+  against a ~09:00 deadline; keep a reusable layout engine and swap in the
+  day's content.
+- **Micro text comps** ($2–$5 one-liners, poems, six-word stories) are a volume
+  game: a clean, distinct angle, submitted fast, no over-investment. Keep each
+  one's voice and premise visibly different from your other entries.
+
+### 9.2 Video entries
+
+- **Know the scoring before building:** some video comps rank by *views*
+  (YouTube Shorts / TikTok), others by a judge. A views comp is a packaging
+  contest (title, first frame, hook); a judged comp is a craft contest.
+- **Vertical first:** 9:16, ~30 s for Shorts-style comps (our GTA 6 clipper
+  entry ran 29.9 s). Hook inside the first 2 seconds, captions burned in,
+  a clear end beat. Build with the Part 4 toolkit (FFmpeg stitching, speed
+  ramps, transcript-first cutting).
+- **Source footage discipline:** cut from the footage the comp allows
+  (typically the official trailer). If the same trailer serves many entrants,
+  your *angle* is the entry: different segment choices, structure and captions
+  from everyone else — two similar-looking clips read as copies (principle 4).
+- **Short ad comps on TikTok** (e.g. a 22 s product ad ranked by views, top 20
+  share the pool): script one idea, one payoff; the **play code goes in the
+  caption** — fetch it per competition via the API (1.5), and if the caption
+  carries the wrong code, edit the caption and re-verify before submitting.
+- **Posting and proof:** post on the user's accounts under the Part 1.5
+  authorisations (or guide the user, principle 8), then verify the *live*
+  post — correct video, public visibility, correct play code — before
+  submitting the entry. Keep the video public until results are published;
+  views are counted at the comp's stated cutoff.
+- **Presentation artifacts decide judged media comps:** where the judge reads
+  a screenshot contact sheet or thumbnail set, treat those frames as the
+  entry — shoot real frames from the finished work (title, mid-action, climax,
+  result), never mock-ups.
+
+---
+
 ## Appendix — What this file cannot transfer
 
 - **Tools & access:** browsers, CLIs, connected accounts, subscriptions. The
